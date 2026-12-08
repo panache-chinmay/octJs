@@ -92,3 +92,84 @@ console.log(q223)
 let q44 =  "mitali"
 //["mi","ali"]
 
+
+
+
+str2 = "javascript"
+
+//console.log(str2.substring(0,4))
+//console.log(str2.substring(4))
+// console.log(str2.substring(4,2))
+// // console.log(str2.substring(4,7))
+
+// console.log(str2.substring(4,0)) // "" slice
+// //str2.substring(0,4)// this is treated at backend
+
+console.log(str2.substring(4,7))
+
+
+
+
+// trimStart()
+
+let city1 = " goa "
+console.log(city1.length)
+city1 = city1.trimStart()
+console.log(city1.length)
+
+
+// trimEnd()
+
+city1 = "goa "
+console.log(city1.length) // 4
+city1 = city1.trimEnd()
+console.log(city1.length) // 3
+
+
+
+// trim()
+city1 = " goa "
+console.log(city1.length)
+city1 = city1.trim()
+console.log(city1.length)
+
+console.log("-".repeat(3))
+console.log("chinmay".repeat(3))
+let q12 = "-".repeat(3).concat("chinmay")
+console.log(q12)
+console.log("7709192441")
+
+let numberM = "7709192441"
+//"******2441"
+console.log("*".repeat("7").concat(numberM.slice(-4)))
+
+// program 6
+
+let info3 = "i am learning javascript"
+let q2a = info3.replace("javascript","python")
+console.log(q2a)
+
+info3 = "i am learning javascript and javascript is easy to learn"
+// info4 = info3.replace("javascript","python")
+// console.log(info4)
+info3 = "i am learning javascript and javascript is easy to learn"
+info5 = info3.replaceAll("javascript","python")
+console.log(info5)
+
+
+//000777
+//777000
+
+// maximum - 5
+
+//  "77700"
+
+
+let numberC  = "777"
+
+//console.log(numberC.padEnd(5,"0"))
+//console.log(numberC.padEnd(8,"0"))
+
+console.log(numberC.padStart(8,"0"))
+
+
