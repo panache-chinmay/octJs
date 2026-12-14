@@ -36,10 +36,10 @@ let students = [
 ]
 
 
-let ia = students.every(function(el){
-    return el.fn.includes("i")
-})
-console.log(ia)
+// let ia = students.every(function(el){
+//     return el.fn.includes("i")
+// })
+// console.log(ia)
 
 
 // // average age of all students
@@ -106,3 +106,5 @@ console.log(ia)
 //     //console.log(students[i])
 //     console.log(students[i]['fn'])
 // }
+
+// map() , filter() , reduce() , forEach(), find(),findindex(),every(), some()
